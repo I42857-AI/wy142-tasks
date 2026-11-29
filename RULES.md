@@ -3,6 +3,17 @@
 入口钩子：`context://memory/projects/-workspace/project_memory.md`（每次唤醒自动加载，读到它就会指向本文件）。
 本文件是唯一规范，改这里，不要另开一份。
 
+## 0. 触发重读的两种时机
+
+1. **新会话 / 被唤醒**：读记忆 → 读本文件 → 读 `/workspace/rules/STATE.md`。
+2. **看到「上下文已被压缩 / compaction / summary 替代了早期对话」这类提示词**：
+   立刻重读 `STATE.md` 和本文件，再继续手上的事。压缩意味着细节已丢，
+   不要凭残存印象操作链路或发布。
+
+`STATE.md` 是进度快照，本文件是规则。两者都在 `/workspace/rules/`，都镜像到
+GitHub `I42857-AI/wy142-tasks`（`RULES.md`、`STATE.md`），沙箱被清也能取回。
+
+
 ## 1. 存储：什么放哪
 
 | 位置 | 性质 | 放什么 |
